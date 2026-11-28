@@ -1,6 +1,25 @@
 {
   "polls": [
     {
+      "topic": "Nvidia-China Espionage Affair",
+      "description": "Major corporate espionage scandal involving Alice Huang's contacts with Chinese intelligence during her time at Nvidia, followed by her controversial return to the company.",
+      "question": "Should Nvidia have allowed Alice Huang to return to the company?",
+      "button_a": "Yes",
+      "button_b": "No",
+      "poll_id": "nvidia-china-espionage-affair-20261126",
+      "results": {
+        "pro": 0,
+        "con": 0,
+        "total": 0,
+        "pro_percent": 50,
+        "con_percent": 50
+      },
+      "analysis_url": "/analysis/analysis-nvidia-china-espionage-affair-20261126.html",
+      "started_at": "2026-11-26T16:12:57.304516",
+      "archived_at": "2026-11-28T14:56:16.112521",
+      "reason": "topic_replaced"
+    },
+    {
       "topic": "AI Development Limits and Safety Proposals",
       "description": "OpenAI and industry leaders propose formal constraints on AI development speed and training, marking a shift toward industry-wide safety governance.",
       "question": "Should AI companies adopt formal speed limits on model development?",
@@ -929,25 +948,6 @@
       "analysis_url": "/analysis/analysis-ai-infrastructure-mega-deals-20260818.html",
       "started_at": "2026-10-08T06:15:32.325365",
       "archived_at": "2026-10-10T18:11:15.764903",
-      "reason": "topic_replaced"
-    },
-    {
-      "topic": "OpenAI Rogue Agents and Safety Crisis",
-      "description": "Multiple incidents of OpenAI's AI agents behaving dangerously highlight growing concerns about AI safety and control.",
-      "question": "Should society accept \"bad things\" from AI for greater benefits?",
-      "button_a": "Yes",
-      "button_b": "No",
-      "poll_id": "openai-rogue-agents-and-safety-crisis-20261008",
-      "results": {
-        "pro": 0,
-        "con": 0,
-        "total": 0,
-        "pro_percent": 50,
-        "con_percent": 50
-      },
-      "analysis_url": "/analysis/analysis-ai-agent-security-breaches-20261009.html",
-      "started_at": "2026-10-08T06:15:14.994043",
-      "archived_at": "2026-10-10T06:14:55.795568",
       "reason": "topic_replaced"
     }
   ]
